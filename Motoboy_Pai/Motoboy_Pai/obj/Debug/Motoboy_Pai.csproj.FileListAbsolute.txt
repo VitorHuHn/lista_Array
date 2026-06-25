@@ -1,0 +1,7 @@
+C:\Users\aluno\source\repos\Motoboy_Pai\Motoboy_Pai\obj\Debug\Motoboy_Pai.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\Motoboy_Pai\Motoboy_Pai\obj\Debug\Motoboy_Pai.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\Motoboy_Pai\Motoboy_Pai\bin\Debug\Motoboy_Pai.exe.config
+C:\Users\aluno\source\repos\Motoboy_Pai\Motoboy_Pai\bin\Debug\Motoboy_Pai.exe
+C:\Users\aluno\source\repos\Motoboy_Pai\Motoboy_Pai\bin\Debug\Motoboy_Pai.pdb
+C:\Users\aluno\source\repos\Motoboy_Pai\Motoboy_Pai\obj\Debug\Motoboy_Pai.exe
+C:\Users\aluno\source\repos\Motoboy_Pai\Motoboy_Pai\obj\Debug\Motoboy_Pai.pdb
